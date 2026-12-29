@@ -13,11 +13,18 @@
 
 ---
 
+## 🎥 Learn with me
+
+- **TechMindd on YouTube:** short tutorials on AI safety, phishing, Python security projects and Cloud Run. [Watch on YouTube](https://www.youtube.com/channel/UCUYy2H-04Y4FblynNpCrC_w)
+- **MYMINDD blog:** step-by-step guides for students on security, Linux and project demos. [Read the blog](https://mymindd.blogspot.com/)
+
+---
+
 ## 🗂️ Active Repositories
 
 | Repository | Purpose |
 |------------|---------|
-| [`economics-for-engineers-bvcoe`](https://github.com/profmohit-edu/economics-for-engineers-bvcoe) | Course materials for Economics for Engineers |
+| [`economics-for-engineers`](https://github.com/profmohit-edu/economics-for-engineers) | Course materials for Economics for Engineers |
 | [`cybersec-training`](https://github.com/profmohit-edu/cybersec-training) | Cybersecurity Summer Training modules |
 
 ---
